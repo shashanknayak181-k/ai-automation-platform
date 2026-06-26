@@ -1,0 +1,58 @@
+@import "tailwindcss";
+
+/* Theme Colors */
+:root{
+  --bg:#172B36;
+  --card:#114C5A;
+  --primary:#FFC801;
+  --secondary:#FF9932;
+  --text:#F1F6F4;
+  --muted:#D9E8E2;
+}
+
+html{
+  scroll-behavior:smooth;
+}
+
+body{
+  margin:0;
+  padding:0;
+  background:var(--bg);
+  color:var(--text);
+  font-family:Inter,sans-serif;
+}
+
+*{
+  box-sizing:border-box;
+}
+
+button{
+  cursor:pointer;
+}
+
+.heading{
+    font-family:"JetBrains Mono", monospace;
+}
+
+.body-text{
+    font-family:"Inter", sans-serif;
+}
+
+.section{
+    max-width:1280px;
+    margin:auto;
+    padding:100px 24px;
+}
+
+.primary-btn{
+    background:var(--primary);
+    color:black;
+    padding:14px 28px;
+    border-radius:12px;
+    font-weight:700;
+    transition:.25s;
+}
+
+.primary-btn:hover{
+    background:var(--secondary);
+}
