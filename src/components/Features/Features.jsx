@@ -1,28 +1,50 @@
+import React from "react";
+import FeatureCard from "./FeatureCard";
 import BentoGrid from "./BentoGrid";
+import Accordion from "./Accordion";
+import "./features.css";
 
-function Features() {
+import features from "./featureData";
+
+const Features = () => {
   return (
-    <section className="bg-[#0B0F14] py-32">
-      <div className="mx-auto max-w-7xl px-6">
+    <section className="features-section" id="features">
+      <div className="container">
+        {/* Section Header */}
+        <div className="section-heading">
+          <span className="section-tag">FEATURES</span>
 
-        <p className="mb-4 text-center uppercase tracking-[0.3em] text-[#FFC801]">
-          FEATURES
-        </p>
+          <h2>
+            Everything you need to build
+            <br />
+            AI-Powered Automation
+          </h2>
 
-        <h2 className="heading text-center text-5xl font-bold text-white">
-          Everything You Need
-        </h2>
+          <p>
+            Create intelligent workflows, deploy AI agents, automate repetitive
+            business processes, and gain actionable insights—all from one
+            unified platform.
+          </p>
+        </div>
 
-        <p className="mx-auto mt-8 mb-20 max-w-2xl text-center text-lg leading-8 text-gray-400">
-          Powerful AI tools designed to automate your workflow,
-          improve productivity and accelerate innovation.
-        </p>
+        {/* Feature Cards */}
+        <div className="features-grid">
+          {features.map((feature) => (
+            <FeatureCard
+              key={feature.id}
+              feature={feature}
+            />
+          ))}
+        </div>
 
+        {/* Bento Grid */}
         <BentoGrid />
 
+        {/* FAQ */}
+        <Accordion />
       </div>
     </section>
   );
-}
+};
 
 export default Features;
