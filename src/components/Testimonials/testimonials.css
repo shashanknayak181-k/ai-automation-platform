@@ -1,0 +1,193 @@
+/* ===========================
+   TESTIMONIALS SECTION
+=========================== */
+
+.testimonials-section{
+    padding:120px 8%;
+    background:#050816;
+    color:#fff;
+}
+
+.testimonials-container{
+    max-width:1300px;
+    margin:auto;
+}
+
+/* ===========================
+   HEADER
+=========================== */
+
+.testimonials-header{
+    text-align:center;
+    margin-bottom:70px;
+}
+
+.testimonials-header h2{
+    margin:20px 0;
+    font-size:clamp(2.3rem,4vw,3.6rem);
+    line-height:1.2;
+}
+
+.testimonials-header p{
+    max-width:720px;
+    margin:auto;
+    color:#9ca3af;
+    line-height:1.8;
+}
+
+/* ===========================
+   GRID
+=========================== */
+
+.testimonials-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(340px,1fr));
+    gap:32px;
+}
+
+/* ===========================
+   CARD
+=========================== */
+
+.testimonial-card{
+
+    background:rgba(255,255,255,.04);
+    border:1px solid rgba(255,255,255,.08);
+    border-radius:26px;
+
+    padding:35px;
+
+    backdrop-filter:blur(18px);
+
+    transition:.35s;
+}
+
+.testimonial-card:hover{
+
+    transform:translateY(-10px);
+
+    border-color:#6366f1;
+
+    box-shadow:0 22px 45px rgba(99,102,241,.22);
+
+}
+
+.testimonial-stars{
+
+    display:flex;
+
+    gap:6px;
+
+    color:#fbbf24;
+
+    font-size:1.2rem;
+
+    margin-bottom:22px;
+
+}
+
+.testimonial-review{
+
+    color:#d1d5db;
+
+    line-height:1.9;
+
+    margin-bottom:32px;
+
+    font-size:1rem;
+
+}
+
+.testimonial-user{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:16px;
+
+}
+
+.avatar{
+
+    width:56px;
+
+    height:56px;
+
+    border-radius:50%;
+
+    background:linear-gradient(135deg,#6366f1,#8b5cf6);
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    font-size:1.3rem;
+
+    font-weight:700;
+
+    color:white;
+
+}
+
+.user-info h4{
+
+    margin-bottom:5px;
+
+    font-size:1.1rem;
+
+}
+
+.user-info p{
+
+    color:#9ca3af;
+
+    font-size:.95rem;
+
+}
+
+/* ===========================
+   RESPONSIVE
+=========================== */
+
+@media(max-width:992px){
+
+.testimonials-grid{
+
+grid-template-columns:1fr;
+
+}
+
+}
+
+@media(max-width:768px){
+
+.testimonials-section{
+
+padding:80px 6%;
+
+}
+
+.testimonials-header h2{
+
+font-size:2.3rem;
+
+}
+
+.testimonial-card{
+
+padding:28px;
+
+}
+
+.avatar{
+
+width:50px;
+
+height:50px;
+
+}
+
+}

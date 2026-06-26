@@ -1,0 +1,131 @@
+.cta-section {
+  position: relative;
+  overflow: hidden;
+  padding: 120px 8%;
+  background: #050816;
+}
+
+.cta-container {
+  position: relative;
+  z-index: 2;
+  max-width: 900px;
+  margin: auto;
+  text-align: center;
+  padding: 70px 50px;
+  border-radius: 28px;
+  background: rgba(255,255,255,.05);
+  border: 1px solid rgba(255,255,255,.08);
+  backdrop-filter: blur(18px);
+}
+
+.cta-glow {
+  position: absolute;
+  width: 500px;
+  height: 500px;
+  background: radial-gradient(circle, rgba(99,102,241,.35), transparent 70%);
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%);
+  filter: blur(80px);
+  animation: pulseGlow 6s ease-in-out infinite;
+}
+
+@keyframes pulseGlow {
+  0%,100%{
+    transform:translate(-50%,-50%) scale(1);
+  }
+  50%{
+    transform:translate(-50%,-50%) scale(1.15);
+  }
+}
+
+.cta-tag {
+  display: inline-block;
+  padding: 8px 18px;
+  border-radius: 999px;
+  background: rgba(99,102,241,.18);
+  color: #8b5cf6;
+  font-size: .85rem;
+  font-weight: 600;
+  letter-spacing: 1px;
+}
+
+.cta-container h2 {
+  margin: 28px 0 20px;
+  color: white;
+  font-size: clamp(2.5rem,5vw,4rem);
+  line-height: 1.15;
+}
+
+.cta-container p {
+  color: #b8c0cf;
+  max-width: 700px;
+  margin: auto;
+  line-height: 1.8;
+  font-size: 1.05rem;
+}
+
+.cta-buttons {
+  margin-top: 45px;
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.primary-btn,
+.secondary-btn {
+  padding: 16px 34px;
+  border-radius: 999px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: .3s;
+}
+
+.primary-btn {
+  border: none;
+  color: white;
+  background: linear-gradient(135deg,#6366f1,#8b5cf6);
+}
+
+.primary-btn:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 18px 35px rgba(99,102,241,.35);
+}
+
+.secondary-btn {
+  background: transparent;
+  color: white;
+  border: 1px solid rgba(255,255,255,.2);
+}
+
+.secondary-btn:hover {
+  border-color: #6366f1;
+  background: rgba(99,102,241,.08);
+}
+
+@media (max-width:768px){
+
+  .cta-section{
+    padding:80px 6%;
+  }
+
+  .cta-container{
+    padding:50px 30px;
+  }
+
+  .cta-container h2{
+    font-size:2.4rem;
+  }
+
+  .cta-buttons{
+    flex-direction:column;
+  }
+
+  .primary-btn,
+  .secondary-btn{
+    width:100%;
+  }
+
+}

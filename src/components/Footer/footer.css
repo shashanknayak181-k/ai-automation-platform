@@ -1,0 +1,157 @@
+/* ===========================
+   FOOTER
+=========================== */
+
+.footer {
+  background: #030712;
+  color: #fff;
+  padding: 90px 8% 30px;
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.footer-container {
+  max-width: 1300px;
+  margin: auto;
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr 2fr;
+  gap: 50px;
+}
+
+/* ===========================
+   BRAND
+=========================== */
+
+.footer-brand h2 {
+  font-size: 2rem;
+  margin-bottom: 20px;
+  background: linear-gradient(135deg, #6366f1, #8b5cf6);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.footer-brand p {
+  color: #9ca3af;
+  line-height: 1.8;
+  max-width: 350px;
+}
+
+/* ===========================
+   LINKS
+=========================== */
+
+.footer-links h4,
+.footer-newsletter h4 {
+  margin-bottom: 20px;
+  font-size: 1.1rem;
+}
+
+.footer-links {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.footer-links a {
+  text-decoration: none;
+  color: #9ca3af;
+  transition: .3s;
+}
+
+.footer-links a:hover {
+  color: #8b5cf6;
+  transform: translateX(5px);
+}
+
+/* ===========================
+   NEWSLETTER
+=========================== */
+
+.footer-newsletter p {
+  color: #9ca3af;
+  line-height: 1.7;
+  margin-bottom: 22px;
+}
+
+.newsletter-box {
+  display: flex;
+  gap: 12px;
+}
+
+.newsletter-box input {
+  flex: 1;
+  padding: 15px;
+  border-radius: 14px;
+  border: 1px solid rgba(255,255,255,.1);
+  background: rgba(255,255,255,.05);
+  color: white;
+  outline: none;
+}
+
+.newsletter-box input::placeholder {
+  color: #6b7280;
+}
+
+.newsletter-box button {
+  padding: 15px 24px;
+  border: none;
+  border-radius: 14px;
+  cursor: pointer;
+  color: white;
+  font-weight: 600;
+  background: linear-gradient(135deg,#6366f1,#8b5cf6);
+  transition: .3s;
+}
+
+.newsletter-box button:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 12px 28px rgba(99,102,241,.35);
+}
+
+/* ===========================
+   BOTTOM
+=========================== */
+
+.footer-bottom {
+  margin-top: 70px;
+  padding-top: 25px;
+  border-top: 1px solid rgba(255,255,255,.08);
+  text-align: center;
+}
+
+.footer-bottom p {
+  color: #6b7280;
+  font-size: .95rem;
+}
+
+/* ===========================
+   RESPONSIVE
+=========================== */
+
+@media (max-width: 1100px) {
+
+  .footer-container {
+    grid-template-columns: repeat(2,1fr);
+  }
+
+}
+
+@media (max-width: 768px) {
+
+  .footer {
+    padding: 70px 6% 25px;
+  }
+
+  .footer-container {
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+
+  .newsletter-box {
+    flex-direction: column;
+  }
+
+  .newsletter-box button {
+    width: 100%;
+  }
+
+}
