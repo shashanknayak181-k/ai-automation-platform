@@ -1,6 +1,7 @@
 import Navbar from "./components/Navbar/Navbar";
 import Hero from "./components/Hero/Hero";
 import Trusted from "./components/Trusted/Trusted";
+import Features from "./components/Features/Features";
 
 function App() {
   return (
@@ -8,6 +9,7 @@ function App() {
       <Navbar />
       <Hero />
       <Trusted />
+      <Features />
     </>
   );
 }
